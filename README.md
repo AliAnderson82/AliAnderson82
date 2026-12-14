@@ -1,6 +1,6 @@
 <div class="markdown-heading" dir="auto">
 <div align="center">
-<img src="./assets/github.png" width="100"/></div>
+<img src="../slash/Gemini_Generated_Image_tkdpcstkdpcstkdp.png" width="100"/></div>
 <h3 align="center" tabindex="-1" class="heading-element" dir="auto">
 <samp>Hey! I am <b><a href="https://alianderson82.github.io/">Ali</a></b> <br>I'm a 16 year old fullstack dev.
 <br>
